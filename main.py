@@ -2,20 +2,7 @@ from fastapi import FastAPI,HTTPException
 from pydantic import BaseModel, Field
 app=FastAPI()
 
-employees = [
-    {
-        "id": 1,
-        "name": "Asha Rahman",
-        "department": "Engineering",
-        "is_active": True,
-    },
-    {
-        "id": 2,
-        "name": "Ravi Kumar",
-        "department": "Finance",
-        "is_active": False,
-    },
-]
+
 
 class EmployeeCreate(BaseModel):
     name : str= Field(min_length=1)
