@@ -9,14 +9,13 @@
 
 ### Completed (Verified)
 - `SETUP-001` – Initialize Git repository (`main`), add `.gitignore`, and push to GitHub (`aslahkp01/workly-backend`).
+- `WORKLY-001` – Stabilize Employee API: refactored into `app/` (`routers`, `schemas`, `services`, `exceptions`), fixed `is_Active` typo & whitespace trimming, added `request_id` middleware + standard error handlers (`404`, `422`), and verified 7/7 `pytest` tests.
 
-### Unverified / Existing Prototype (Requires Verification in `WORKLY-001`)
-- Prototype endpoints in `main.py` (`GET /`, `GET /health`, `GET /employees`, `GET /employees/{id}`, `POST /employees`):
-  - Only manually/partially tested earlier; `POST /employees` had a reported 500 during earlier testing.
-  - Known bugs: `is_Active` typo in `EmployeeCreate`, unknown keys silently ignored instead of `422`, whitespace-only strings accepted, in-memory list only.
+### Unverified / Existing Prototype
+- *(None — prototype gaps resolved in `WORKLY-001`.)*
 
 ### In Progress
-- `WORKLY-001` – Stabilize Employee API, structure `routers/` & `schemas/`, standardize error responses, and add `pytest` tests.
+- *(Ready to start `WORKLY-002` – PostgreSQL, SQLAlchemy, Alembic & `/ready`)*
 
 ---
 
@@ -24,7 +23,7 @@
 
 | ID | Milestone | Story / Scope | Status |
 | --- | --- | --- | --- |
-| `WORKLY-001` | M1 · Stabilize Employee API | Refactor `main.py` into routers & schemas; fix validation (`422`), lookup (`404`), create (`201`), standard errors, and tests | In Progress |
+| `WORKLY-001` | M1 · Stabilize Employee API | Refactor `main.py` into routers & schemas; fix validation (`422`), lookup (`404`), create (`201`), standard errors, and tests | Done |
 | `WORKLY-002` | M2 · Persist Records | Configure settings, PostgreSQL connection, SQLAlchemy, Alembic, and `/ready` | Pending |
 | `WORKLY-003` | M2 · Persist Records | Implement `EMP-01` persistence (`code`, normalized `email`, `start_date`, `manager_id`), `409` on duplicates, cursor pagination, `/api/v1` prefix | Pending |
 | `WORKLY-004` | M3 · Secure Access | Implement `AUTH-01` invitations, password hashing, JWT login/refresh/logout, password reset | Pending |

@@ -10,9 +10,9 @@
 ## Delivery Milestones (From PRD)
 
 ### Release 1 – Pilot Core HR Workflow (Current Target)
-1. **Milestone 1 · Stabilize Employee API (`WORKLY-001`)** — *In Progress*
+1. **Milestone 1 · Stabilize Employee API (`WORKLY-001`)** — *Completed*
    - Separate routers and schemas, fix prototype validation (`is_Active` typo, whitespace trimming, unexpected keys), standardize error format, add `pytest` tests.
-2. **Milestone 2 · Persist Records (`WORKLY-002`, `WORKLY-003`)** — *Pending*
+2. **Milestone 2 · Persist Records (`WORKLY-002`, `WORKLY-003`)** — *Next Up*
    - PostgreSQL, SQLAlchemy, Alembic migrations, `/ready` check, unique employee `code` & normalized `email`, cursor pagination.
 3. **Milestone 3 · Secure Access (`WORKLY-004` to `WORKLY-007`)** — *Pending*
    - Single-use invitations, password hashing, JWT access/refresh tokens, session revocation, RBAC & record-level scoping, employee search/edit/deactivation (`409` versioning), immutable audit logs.
