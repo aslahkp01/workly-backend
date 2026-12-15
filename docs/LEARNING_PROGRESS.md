@@ -9,6 +9,8 @@
 - **Git & Repository Setup:** `.gitignore` for `.venv/`, initializing a repository, committing only tracked source files, connecting to GitHub (`origin/main`).
 - **Phase 0 – Client Discovery:** Functional requirements vs. non-functional requirements vs. business rules; checking existing requirements before asking client questions; identifying scope boundaries (breaks/OT/biometrics deferred).
 - **Phase 1 – Planning & Backlog:** Breaking a PRD into Epics, User Stories, Acceptance Criteria, and ordered Milestones.
+- **WORKLY-001 (FastAPI Architecture & Validation):** Layered separation (`routers`, `schemas`, `services`, `exceptions`), Pydantic v2 strict validation (`extra="forbid"`, `str_strip_whitespace=True`), `request_id` middleware, central `@app.exception_handler`, and `pytest` + `TestClient`.
+- **WORKLY-002 (Database Foundations):** `.env` & `pydantic-settings`, SQLAlchemy `engine`/`SessionLocal`/`get_db()` (`try...finally: db.close()`), Alembic migrations (`alembic/env.py`), `/ready` readiness check, and FastAPI `dependency_overrides` for testing.
 
 ## Currently Learning (Phase 2 & `WORKLY-001`)
 - Client-server request-response lifecycle (Flutter -> FastAPI -> Database -> JSON response).

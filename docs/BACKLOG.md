@@ -10,12 +10,13 @@
 ### Completed (Verified)
 - `SETUP-001` – Initialize Git repository (`main`), add `.gitignore`, and push to GitHub (`aslahkp01/workly-backend`).
 - `WORKLY-001` – Stabilize Employee API: refactored into `app/` (`routers`, `schemas`, `services`, `exceptions`), fixed `is_Active` typo & whitespace trimming, added `request_id` middleware + standard error handlers (`404`, `422`), and verified 7/7 `pytest` tests.
+- `WORKLY-002` – Database Setup: configured `.env` + `pydantic-settings` (`app/config.py`), PostgreSQL 18 + SQLAlchemy (`app/database.py`), Alembic migrations (`alembic/env.py`), `GET /ready` (`200`/`503`), and verified 9/9 `pytest` tests.
 
 ### Unverified / Existing Prototype
 - *(None — prototype gaps resolved in `WORKLY-001`.)*
 
 ### In Progress
-- *(Ready to start `WORKLY-002` – PostgreSQL, SQLAlchemy, Alembic & `/ready`)*
+- *(Ready to start `WORKLY-003` – Persist `Employee` & `Department` in PostgreSQL)*
 
 ---
 
@@ -24,7 +25,7 @@
 | ID | Milestone | Story / Scope | Status |
 | --- | --- | --- | --- |
 | `WORKLY-001` | M1 · Stabilize Employee API | Refactor `main.py` into routers & schemas; fix validation (`422`), lookup (`404`), create (`201`), standard errors, and tests | Done |
-| `WORKLY-002` | M2 · Persist Records | Configure settings, PostgreSQL connection, SQLAlchemy, Alembic, and `/ready` | Pending |
+| `WORKLY-002` | M2 · Persist Records | Configure settings, PostgreSQL connection, SQLAlchemy, Alembic, and `/ready` | Done |
 | `WORKLY-003` | M2 · Persist Records | Implement `EMP-01` persistence (`code`, normalized `email`, `start_date`, `manager_id`), `409` on duplicates, cursor pagination, `/api/v1` prefix | Pending |
 | `WORKLY-004` | M3 · Secure Access | Implement `AUTH-01` invitations, password hashing, JWT login/refresh/logout, password reset | Pending |
 | `WORKLY-005` | M3 · Secure Access | Implement RBAC, record-level authorization scoping, and `GET /api/v1/me` | Pending |
